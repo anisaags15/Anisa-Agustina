@@ -1,0 +1,89 @@
+<div class="container d-flex justify-content-center align-items-center" style="min-height: 100vh;">
+  <div class="col-md-4">
+
+<div class="text-center mb-3">
+  <img 
+    src="img/image.png" 
+    alt="Logo Sekolah"
+    style="
+      width: 110px; 
+      height: 110px; 
+      object-fit: cover; 
+      border-radius: 50%;
+      border: none;
+      padding: 0;
+      background: none;
+      box-shadow: none;
+    "
+  >
+</div>
+    <!-- CARD LOGIN -->
+    <div class="card border-0 shadow-sm p-4 rounded-4 mt-2">
+
+      <h4 class="text-center fw-bold mb-4" style="color: #2a4d9b;">
+        Login Admin
+      </h4>
+
+      <% if (msg && msg.length > 0) { %>
+        <div class="alert alert-danger text-center py-2 rounded-3">
+          <%= msg %>
+        </div>
+      <% } %>
+
+      <form action="/login" method="POST">
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Username</label>
+          <input 
+            type="text"
+            name="username"
+            class="form-control rounded-3"
+            placeholder="Masukkan username"
+            required>
+        </div>
+
+        <div class="mb-3">
+          <label class="form-label fw-semibold">Password</label>
+          <input 
+            type="password"
+            name="password"
+            class="form-control rounded-3"
+            placeholder="Masukkan password"
+            required>
+        </div>
+
+        <button 
+          type="submit" 
+          class="btn w-100 text-white fw-semibold rounded-3 py-2"
+          style="background-color: #2a4d9b;">
+          Login
+        </button>
+
+      </form>
+
+    </div>
+
+  </div>
+</div>
+
+<style>
+  body {
+    background: #f1f4fb;
+    font-family: "Segoe UI", sans-serif;
+  }
+
+  .form-control {
+    padding: 10px 12px;
+    border-radius: 10px;
+    border: 1px solid #d8dce5;
+  }
+
+  .form-control:focus {
+    border-color: #2a4d9b;
+    box-shadow: none;
+  }
+
+  .btn:hover {
+    background-color: #1e3a7a !important;
+  }
+</style>
